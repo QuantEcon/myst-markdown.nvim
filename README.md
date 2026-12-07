@@ -1,5 +1,10 @@
 # myst-markdown.nvim
 
+> [!IMPORTANT]
+> **This repository is archived. Use [myst-markdown-tree-sitter.nvim](https://github.com/QuantEcon/myst-markdown-tree-sitter.nvim) instead.**
+> This was an early regex-syntax prototype, replaced in August 2025 by the tree-sitter plugin, which has releases, documentation and tests.
+> Both plugins ship the same Lua module (`myst-markdown`), so uninstall this one before installing the other.
+
 A Neovim extension for [MyST Markdown](https://mystmd.org) syntax highlighting.
 
 ## Features
